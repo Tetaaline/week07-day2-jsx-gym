@@ -4,6 +4,8 @@ import Exercise03 from "./exercises/Exercise03.jsx"
 import Exercise04 from "./exercises/Exercise04.jsx"
 import Exercise05 from "./exercises/Exercise05.jsx"
 import Exercise06 from "./exercises/Exercise06.jsx"
+import Exercise07 from "./exercises/Exercise07.jsx"
+import Exercise08 from "./exercises/Exercise08.jsx"
 
 function Section({ title, children }) {
   return (
@@ -36,6 +38,12 @@ function App() {
       </Section>
       <Section title="06 — Expression vs statement">
         <Exercise06 />
+      </Section>
+      <Section title="07 — Fragment practice">
+        <Exercise07 />
+      </Section>
+      <Section title="08 — Style object">
+        <Exercise08 />
       </Section>
     </main>
   )
