@@ -8,6 +8,7 @@ import Exercise07 from "./exercises/Exercise07.jsx"
 import Exercise08 from "./exercises/Exercise08.jsx"
 import Exercise09 from "./exercises/Exercise09.jsx"
 import Exercise10 from "./exercises/Exercise10.jsx"
+import CourseRegistration from "./components/CourseRegistration.jsx"
 
 function Section({ title, children }) {
   return (
@@ -53,6 +54,8 @@ function App() {
       <Section title="10 — Arrays and comments">
         <Exercise10 />
       </Section>
+      <h2 className="pt-4 text-2xl font-bold">Part B — HTML to JSX</h2>
+      <CourseRegistration />
     </main>
   )
 }
