@@ -6,6 +6,8 @@ import Exercise05 from "./exercises/Exercise05.jsx"
 import Exercise06 from "./exercises/Exercise06.jsx"
 import Exercise07 from "./exercises/Exercise07.jsx"
 import Exercise08 from "./exercises/Exercise08.jsx"
+import Exercise09 from "./exercises/Exercise09.jsx"
+import Exercise10 from "./exercises/Exercise10.jsx"
 
 function Section({ title, children }) {
   return (
@@ -44,6 +46,12 @@ function App() {
       </Section>
       <Section title="08 — Style object">
         <Exercise08 />
+      </Section>
+      <Section title="09 — Tailwind conditional class">
+        <Exercise09 />
+      </Section>
+      <Section title="10 — Arrays and comments">
+        <Exercise10 />
       </Section>
     </main>
   )
