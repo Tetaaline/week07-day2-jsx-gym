@@ -1,6 +1,9 @@
 import Exercise01 from "./exercises/Exercise01.jsx"
 import Exercise02 from "./exercises/Exercise02.jsx"
 import Exercise03 from "./exercises/Exercise03.jsx"
+import Exercise04 from "./exercises/Exercise04.jsx"
+import Exercise05 from "./exercises/Exercise05.jsx"
+import Exercise06 from "./exercises/Exercise06.jsx"
 
 function Section({ title, children }) {
   return (
@@ -24,6 +27,15 @@ function App() {
       </Section>
       <Section title="03 — HTML attribute conversion">
         <Exercise03 />
+      </Section>
+      <Section title="04 — Dynamic greeting">
+        <Exercise04 />
+      </Section>
+      <Section title="05 — Attribute expressions">
+        <Exercise05 />
+      </Section>
+      <Section title="06 — Expression vs statement">
+        <Exercise06 />
       </Section>
     </main>
   )
