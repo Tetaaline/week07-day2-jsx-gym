@@ -1,16 +1,37 @@
-# React + Vite
+# JSX Gym
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Class session: Week 7, Day 2 (Tuesday): JSX Syntax & Rendering Elements
 
-Currently, two official plugins are available:
+## What it does
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Ten small JSX exercises, each in its own component in `src/exercises/`, plus one HTML-to-JSX conversion. All of them show on one page in labelled sections.
 
-## React Compiler
+| # | Exercise | What it shows |
+| --- | --- | --- |
+| 01 | One root | Two tags wrapped in a `<header>` parent, and the same with a Fragment |
+| 02 | Close every tag | Contact card with self-closed `<img />`, `<input />`, `<br />` and a closed list |
+| 03 | HTML attribute conversion | Form using `className`, `htmlFor` (matching input ids), `tabIndex` and `onClick` |
+| 04 | Dynamic greeting | "Hello, NAME from CITY" and next year worked out with `{year + 1}` |
+| 05 | Attribute expressions | Image with `src={...}`, an `alt` built with a template string, `width` and `height` |
+| 06 | Expression vs statement | Pass/Retry worked out with `if` before `return`, then with a ternary |
+| 07 | Fragment practice | `<h2>`, `<p>` and `<ul>` with no extra `<div>` |
+| 08 | Style object | Notice box with `backgroundColor`, `padding`, `borderRadius` and a dynamic border colour |
+| 09 | Tailwind conditional class | Badge that is green when `isActive` is true and grey otherwise |
+| 10 | Arrays and comments | Three technologies rendered with `map()` and stable keys, plus a JSX comment |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Part B:** `src/components/CourseRegistration.jsx` converts the registration HTML to JSX. The course, seats and image path go in through `{}`, the button uses `onClick={register}`, and every tag is closed.
 
-## Expanding the Oxlint configuration
+The photo at `public/images/bootcamp.jpg` is a placeholder. Replace it with any photo that has the same name.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## How to run
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the link Vite prints (usually http://localhost:5173).
+
+## Author
+
+Teta Aline
